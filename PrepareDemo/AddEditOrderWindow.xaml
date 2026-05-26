@@ -1,0 +1,52 @@
+﻿<Window x:Class="PrepareDemo.AddEditOrderWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PrepareDemo"
+        mc:Ignorable="d"
+        Title="AddEditOrderWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+
+        <ScrollViewer>
+            <StackPanel Margin="20">
+                <TextBlock Text="Дата Заказа"/>
+                <DatePicker Name="OrderDataOrder"/>
+
+                <TextBlock Text="Дата Доставки"/>
+                <DatePicker Name="OrderDataDelivery"/>
+
+                <TextBlock Text="Статус"/>
+                <ComboBox Name="OrderStatus"/>
+
+                <TextBlock Text="Пункт выдачи"/>
+                <ComboBox Name="OrderPickUpPoint"/>
+
+                <TextBlock Text="Код"/>
+                <TextBox Name="OrderCode"/>
+
+                <TextBlock Text="Покупатель ID"/>
+                <TextBox Name="OrderCustomerID"/>
+            </StackPanel>
+        </ScrollViewer>
+
+        <Button Grid.Row="1"
+                Name = "ExitButton"
+                Content="Выйти"
+                Click="ExitButton_Click"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Center"/>
+
+        <Button Grid.Row="1"
+                Name = "SaveButton"
+                Content="Сохранить"
+                Click="SaveButton_Click"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Center"/>
+
+    </Grid>
+</Window>
